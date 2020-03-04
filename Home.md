@@ -5,3 +5,8 @@ PcGeek Classic Control Panel - Keep it simple . Speedy access to PC settings. Ca
 Suggestions or issues email info@pcgeek.net.au
 
 
+![](https://github.com/Pcgeek42/Pcgeek-Control-Panel/blob/master/Capture.JPG)
+
+
+
+
